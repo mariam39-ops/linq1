@@ -19,9 +19,15 @@ namespace liq1
             {
                 Console.WriteLine(n);
             }
-            
-            
 
+            //q3 
+
+            Console.WriteLine("------------------------------------------------");
+            var sourt = Source.ProductList.OrderBy(p =>p.UnitPrice);
+            foreach(var s in sourt)
+            {
+                Console.WriteLine($"{s.ProductName},{s.UnitPrice}");
+            }
 
         }
     }
