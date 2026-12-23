@@ -43,7 +43,16 @@ namespace liq1
             foreach(var s in stock)
             {
                 Console.WriteLine($"{s.Category} , {s.UnitsInStock}");
+
             }
+            //q6
+            Console.WriteLine("------------------------------------------------6");
+            var pro=Source.ProductList.Select(pr=>new { pr.ProductName,pr.UnitPrice,stock=pr.UnitsInStock>0?"Avaliable":"out of stock"});
+            foreach(var pr in pro)
+            {
+                Console.WriteLine($"{pr.ProductName},{pr.UnitPrice},{pr.stock}");
+            }
+
 
         }
     }
