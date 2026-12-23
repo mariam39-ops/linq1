@@ -14,7 +14,7 @@ namespace liq1
                 Console.WriteLine($"{s.ProductName}{s.UnitPrice} ");
             }
             //q2
-            Console.WriteLine("------------------------------------------------");
+            Console.WriteLine("------------------------------------------------2");
             var nameProuduct = Source.ProductList.Select(productN => productN.ProductName);
             foreach(var n in nameProuduct)
             {
@@ -23,18 +23,26 @@ namespace liq1
 
             //q3 
 
-            Console.WriteLine("------------------------------------------------");
+            Console.WriteLine("------------------------------------------------3");
             var sourt = Source.ProductList.OrderBy(p =>p.UnitPrice);
             foreach(var s in sourt)
             {
                 Console.WriteLine($"{s.ProductName},{s.UnitPrice}");
             }
             //q4
-            Console.WriteLine("------------------------------------------------");
+            Console.WriteLine("------------------------------------------------4");
             var allProuduct = Source.ProductList.Where(u => u.UnitPrice >= 10 && u.UnitPrice <= 30);
             foreach (var a in allProuduct)
             {
                 Console.WriteLine($"{a.ProductName}{a.UnitPrice}");
+            }
+            //q5 
+            Console.WriteLine("------------------------------------------------5");
+
+            var stock = Source.ProductList.Where(s => s.UnitsInStock > 0 && s.Category == "Spices & Condiments");
+            foreach(var s in stock)
+            {
+                Console.WriteLine($"{s.Category} , {s.UnitsInStock}");
             }
 
         }
