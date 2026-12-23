@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Security.AccessControl;
 
 namespace liq1
 {
@@ -27,6 +28,13 @@ namespace liq1
             foreach(var s in sourt)
             {
                 Console.WriteLine($"{s.ProductName},{s.UnitPrice}");
+            }
+            //q4
+            Console.WriteLine("------------------------------------------------");
+            var allProuduct = Source.ProductList.Where(u => u.UnitPrice >= 10 && u.UnitPrice <= 30);
+            foreach (var a in allProuduct)
+            {
+                Console.WriteLine($"{a.ProductName}{a.UnitPrice}");
             }
 
         }
