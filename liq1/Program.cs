@@ -12,7 +12,15 @@ namespace liq1
             {
                 Console.WriteLine($"{s.ProductName}{s.UnitPrice} ");
             }
-
+            //q2
+            Console.WriteLine("------------------------------------------------");
+            var nameProuduct = Source.ProductList.Select(productN => productN.ProductName);
+            foreach(var n in nameProuduct)
+            {
+                Console.WriteLine(n);
+            }
+            
+            
 
 
         }
