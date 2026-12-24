@@ -66,7 +66,20 @@ namespace liq1
             {
                 Console.WriteLine($"{s.ProductName}:{s.Category}:{s.UnitPrice}");
             }
-
+            //q9
+            Console.WriteLine("------------------------------------------------9");
+            var get = Source.ProductList.Where(n => n.Category == "Beverages").OrderByDescending(n => n.UnitsInStock);
+            foreach(var e in get)
+            {
+                Console.WriteLine($" {e.ProductName},{e.UnitsInStock}");
+            }
+            //q10
+            Console.WriteLine("------------------------------------------------10");
+            var sntax = from u in Source.CustomerList
+                        from o in u.Orders
+                        where o.OrderDate.Year >= 1997
+                        select new { u.CustomerID, o.OrderDate };
+                       
         }
     }
 }
