@@ -79,7 +79,14 @@ namespace liq1
                         from o in u.Orders
                         where o.OrderDate.Year >= 1997
                         select new { u.CustomerID, o.OrderDate };
-                       
+            //q11
+            Console.WriteLine("------------------------------------------------11");
+            var result = Source.ProductList .Select((p, index) => $"{index + 1}. {p.ProductName}");
+
+            foreach (var line in result)
+            {
+                Console.WriteLine(line);
+            }
         }
     }
 }
