@@ -52,7 +52,13 @@ namespace liq1
             {
                 Console.WriteLine($"{pr.ProductName},{pr.UnitPrice},{pr.stock}");
             }
-
+            //q7
+            Console.WriteLine("------------------------------------------------7");
+            var print = Source.ProductList.Select((pri, Index) => $"{Index+1}{ pri.ProductName }");
+            foreach(var p in print)
+            {
+                Console.WriteLine(p);
+            }
 
         }
     }
