@@ -59,6 +59,13 @@ namespace liq1
             {
                 Console.WriteLine(p);
             }
+            //q8
+            Console.WriteLine("------------------------------------------------8");
+            var sortA = Source.ProductList.OrderBy(s => s.Category).ThenByDescending(s => s.UnitPrice);
+            foreach(var s in sortA)
+            {
+                Console.WriteLine($"{s.ProductName}:{s.Category}:{s.UnitPrice}");
+            }
 
         }
     }
